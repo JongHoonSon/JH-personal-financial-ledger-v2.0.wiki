@@ -96,4 +96,4 @@
 ![댓글 삭제](https://user-images.githubusercontent.com/100356649/217254960-af94c1cf-ab8e-4594-8c5c-970b2b8043f4.gif)
 
 댓글 좋아요
-![댓글 좋아요](https://user-images.githubusercontent.com/100356649/217254965-75bfa25d-7d8b-4094-9596-c23f8f462256.gif)
+![댓글 좋아요](https://user-images.githubusercontent.com/100356649/217271945-67c3bdc4-9ecb-4955-b4a0-45d116b49e81.gif)
