@@ -4,7 +4,7 @@
 ![회원가입](https://user-images.githubusercontent.com/100356649/217254395-01798ef7-ad3b-440b-be25-9c23431a6e65.gif)
 
 로그인
-![로그인](https://user-images.githubusercontent.com/100356649/217254420-bace9019-c163-4a31-8581-b2506bb37fdb.gif)
+![로그인](https://user-images.githubusercontent.com/100356649/217256324-187ff4cf-d132-4d83-a22b-cd3703e694c1.gif)
 
 구글로그인
 ![구글로그인](https://user-images.githubusercontent.com/100356649/217254453-5275ea92-b70c-4b45-801b-1ec2a54368e6.gif)
