@@ -1,1 +1,1 @@
-JH Personal Finalcial Ledger
+JH Personal Finalcial Ledger에 대한 소개
