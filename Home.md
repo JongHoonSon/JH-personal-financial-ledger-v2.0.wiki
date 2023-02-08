@@ -1,1 +1,1 @@
-JH Personal Finalcial Ledger에 대한 소개
+JH Personal Finalcial Ledger에 대한 소개 및 구현 과정에서 고민한 점 들은 옆의 사이드 바에서 확인해 주세요 :) ->
