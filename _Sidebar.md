@@ -11,5 +11,3 @@
 - [프론트엔드 구현 과정에서 고민한 것들](https://github.com/JongHoonSon/JH-personal-financial-ledger-v2.0/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EA%B5%AC%ED%98%84-%EA%B3%BC%EC%A0%95%EC%97%90%EC%84%9C-%EA%B3%A0%EB%AF%BC%ED%95%9C-%EA%B2%83%EB%93%A4)
 
 - [백엔드 구현 과정에서 고민한 것들](https://github.com/JongHoonSon/JH-personal-financial-ledger-v2.0/wiki/%EB%B0%B1%EC%97%94%EB%93%9C-%EA%B5%AC%ED%98%84-%EA%B3%BC%EC%A0%95%EC%97%90%EC%84%9C-%EA%B3%A0%EB%AF%BC%ED%95%9C-%EA%B2%83%EB%93%A4)
-
-- [배포 과정에서 고민한 것들](https://github.com/JongHoonSon/JH-personal-financial-ledger-v2.0/wiki/%EB%B0%B0%ED%8F%AC-%EA%B3%BC%EC%A0%95%EC%97%90%EC%84%9C-%EA%B3%A0%EB%AF%BC%ED%95%9C-%EA%B2%83%EB%93%A4)
